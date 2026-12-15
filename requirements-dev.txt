@@ -1,0 +1,7 @@
+# The app's requirements, plus the notebook's plotting/statistics packages and Jupyter to run them.
+-r requirements.txt
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+scikit-learn>=1.5
+jupyter>=1.0
